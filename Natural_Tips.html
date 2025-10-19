@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Health Tips</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fdf6e3;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      color: #2e8b57;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      color: #555;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .issue {
+      background: #fff8dc;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      transition: all 0.3s;
+    }
+
+    .issue:hover {
+      background: #fffacd;
+    }
+
+    .issue img.icon {
+      width: 50px;
+      height: 50px;
+      margin-right: 15px;
+    }
+
+    .issue h2 {
+      color: #2e8b57;
+      font-size: 18px;
+    }
+
+    .remedy {
+      display: none;
+      margin-top: 10px;
+      padding-left: 65px;
+      border-left: 3px solid #2e8b57;
+    }
+
+    .remedy ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    .ingredient-images {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .ingredient-images img {
+      width: 50px;
+      height: 50px;
+      margin-right: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      .issue {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .issue img.icon {
+        margin-bottom: 10px;
+      }
+
+      .remedy {
+        padding-left: 0;
+        border-left: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Natural Health Tips & Remedies</h1>
+    <p>Click on any health issue to see natural remedies with ingredient images</p>
+  </header>
+
+  <div class="container">
+
+    <div class="issue" onclick="toggleRemedy(0)">
+      <img src="indigestion.png" alt="Indigestion" class="icon">
+      <h2>1. Indigestion</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Drink warm water with cumin (jeera) seeds.</li>
+        <li>Chew ginger or drink ginger tea.</li>
+        <li>Soak fenugreek (methi) seeds overnight and drink in the morning.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="ginger.png" alt="Ginger">
+        <img src="cumin.png" alt="Cumin Seeds">
+        <img src="fenugreek.png" alt="Fenugreek Seeds">
+      </div>
+    </div>
+
+    <div class="issue" onclick="toggleRemedy(1)">
+      <img src="cold.png" alt="Cold" class="icon">
+      <h2>2. Common Cold</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Drink warm water with honey and lemon.</li>
+        <li>Ginger and tulsi (holy basil) tea.</li>
+        <li>Steam inhalation with mint.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="honey.png" alt="Honey">
+        <img src="lemon.png" alt="Lemon">
+        <img src="ginger.png" alt="Ginger">
+        <img src="tulsi.png" alt="Tulsi">
+      </div>
+    </div>
+
+    <div class="issue" onclick="toggleRemedy(2)">
+      <img src="cough.png" alt="Cough" class="icon">
+      <h2>3. Cough</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Mix turmeric and honey and consume once daily.</li>
+        <li>Boil carom seeds (ajwain) in water and drink warm.</li>
+        <li>Drink warm water with black pepper and ginger.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="turmeric.png" alt="Turmeric">
+        <img src="honey.png" alt="Honey">
+        <img src="ajwain .png" alt="Ajwain">
+        <img src="ginger.png" alt="Ginger">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(3)">
+      <img src="sore_throat.png" alt="Sore Throat" class="icon">
+      <h2>4. Sore Throat</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Gargle with warm salt water.</li>
+        <li>Drink warm herbal teas with honey.</li>
+        <li>Chew clove or fennel seeds.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="honey.png" alt="Honey">
+        <img src="clove.png" alt="Clove">
+        <img src="fennelseeds.png" alt="Fennel Seeds">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(4)">
+      <img src="motions.png" alt="Motion Sickness" class="icon">
+      <h2>5. Diarrhea / Nausea</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Chew fresh ginger slices or sip ginger tea.</li>
+        <li>Drink lemon water with a pinch of salt.</li>
+        <li>Smell peppermint oil or inhale fresh mint aroma.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="ginger.png" alt="Ginger">
+        <img src="lemon.png" alt="Lemon">
+        <img src="mint.png" alt="Mint">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(5)">
+      <img src="https://img.icons8.com/fluency/48/thermometer.png" alt="Fever" class="icon">
+      <h2>6. Fever</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Drink plenty of water and fresh fruit juices.</li>
+        <li>Apply a cool compress on forehead.</li>
+        <li>Drink tulsi or ginger tea.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="tulsi.png" alt="Tulsi">
+        <img src="ginger.png" alt="Ginger">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(6)">
+      <img src="bodypains.png" alt="Back Pain" class="icon">
+      <h2>7. Back / Body Pains</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Apply warm compress or turmeric paste.</li>
+        <li>Light stretching exercises.</li>
+        <li>Drink warm water with ginger and turmeric.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="ginger.png" alt="Ginger">
+        <img src="turmeric.png" alt="Turmeric">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(7)">
+      <img src="cramps.png" alt="Period Cramps" class="icon">
+      <h2>8. Period Cramps</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Apply a warm heating pad on the abdomen.</li>
+        <li>Drink fennel seed tea or ginger tea.</li>
+        <li>Light yoga or stretching can help relieve cramps.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="fennelseeds.png" alt="Fennel Seeds">
+        <img src="ginger.png" alt="Ginger">
+      </div>
+    </div>
+    <div class="issue" onclick="toggleRemedy(8)">
+      <img src="migraine.png" alt="Migraine" class="icon">
+      <h2>9. Migraine / Headache</h2>
+    </div>
+    <div class="remedy">
+      <ul>
+        <li>Apply a cold compress on forehead or neck.</li>
+        <li>Drink water with herbal teas.</li>
+        <li>Inhale peppermint or lavender essential oils.</li>
+      </ul>
+      <div class="ingredient-images">
+        <img src="mint.png" alt="Peppermint">
+        <img src="lavender.png" alt="Lavender">
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Natural Health Tips. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleRemedy(index) {
+      const remedies = document.querySelectorAll('.remedy');
+      const current = remedies[index];
+      current.style.display = current.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
